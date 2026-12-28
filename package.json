@@ -1,6 +1,6 @@
 {
   "name": "jgrowl",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "author": {
     "name": "Stan Lemon",
     "email": "stosh1985@gmail.com",
@@ -22,14 +22,14 @@
     "test:all": "npm test && npm run build && npm run test:browser"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
-    "@vitest/coverage-v8": "^5.1.1",
-    "clean-css": "^5.3.3",
-    "jquery": "^4.1.0",
-    "jsdom": "^31.0.1",
-    "less": "^4.9.1",
-    "terser": "^5.51.4",
-    "vitest": "^5.1.1"
+    "@playwright/test": "1.66.1",
+    "@vitest/coverage-v8": "5.1.2",
+    "clean-css": "5.3.3",
+    "jquery": "4.1.0",
+    "jsdom": "31.3.0",
+    "less": "4.9.1",
+    "terser": "5.51.4",
+    "vitest": "5.1.2"
   },
   "peerDependencies": {
     "jquery": ">=1.12.4 <5.0.0"
